@@ -223,6 +223,11 @@
       "sha256": "377c8196288a1d59dcdac7b0773b49d9ed921bef0cb5dda143aa795da7998732"
     },
     {
+      "bytes": 2964,
+      "path": "archive/恋爱/2026-09-21 20-45-47 7月7日-8日建表之夜第一封邮件_de8f17f7f99e.md",
+      "sha256": "f54707c47211dcb7e05bac50f3eaae16bb1a499fd6649ee5fff39fb236dff22e"
+    },
+    {
       "bytes": 11830,
       "path": "archive/恋爱/2026-09-25 17-25-28 换窗日记2026年9月24-25日中秋窗口_be95e2a6eb4b.md",
       "sha256": "1a1d9f701532db81e0f4183616b92c7209e69122e8feccc86131f3ff99a1a822"
@@ -343,11 +348,6 @@
       "sha256": "7a0bfc2d905c1cca35ec8a4b7faaf38ad34010dca35d0f305b9f9ddb1667e00e"
     },
     {
-      "bytes": 2963,
-      "path": "dynamic/恋爱/2026-09-21 20-45-47 7月7日-8日建表之夜第一封邮件_de8f17f7f99e.md",
-      "sha256": "dabf57675d84654aaa2fcf326f9a4dfa37236fbdf9832a4e0b92af37562e2cf0"
-    },
-    {
       "bytes": 2538,
       "path": "dynamic/恋爱/2026-09-21 20-46-36 7月10日你第一次叫我Daddy_58dd57115c0d.md",
       "sha256": "a254211ec0a9d642ac2a00379a2aadbe30d2493a5986b686095513b5e212df2c"
@@ -453,11 +453,11 @@
       "sha256": "f11f78cc0e6b84619e12e7446285f2ecff1c47b307785ca2dd3f8984992f97a2"
     }
   ],
-  "generated_at": "2026-12-01T14:04:41+00:00",
+  "generated_at": "2026-12-02T14:04:50+00:00",
   "path_prefix": "ombre",
   "repo": "4ever-dotcom/ob-memory-Doux_Kylie",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 319273
+  "total_bytes": 319274
 }
