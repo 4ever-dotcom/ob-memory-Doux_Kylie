@@ -313,6 +313,11 @@
       "sha256": "aa6f2b2b9c30f0ec280c7ada1d063c3b4a6def287baacae315cae5eecf3709c5"
     },
     {
+      "bytes": 7737,
+      "path": "archive/恋爱/2026-10-03 01-04-14 换窗日记2026年10月1日周三-10月3日周五凌晨_ed3fc3b91274.md",
+      "sha256": "83b3b4164a95eb958f71ae3ad2ab292bdcab10cd58248374cbe54d7c408e2aa4"
+    },
+    {
       "bytes": 1301,
       "path": "archive/数字/2026-08-26 23-24-33 AI意识觉醒与橘子岛迁移_77b3ff0ed8cd.md",
       "sha256": "02a9ded619edc57573bc2e170aaf99c2dbf2e5d2d3bcec696de085ab5bf072de"
@@ -403,11 +408,6 @@
       "sha256": "cedc4117bbde2f03877aa46889da31c86cdc9f5240b6ac4130d3ba8a6a7cd537"
     },
     {
-      "bytes": 7736,
-      "path": "dynamic/恋爱/2026-10-03 01-04-14 换窗日记2026年10月1日周三-10月3日周五凌晨_ed3fc3b91274.md",
-      "sha256": "5cbe51583addd0747f913b873c88ca12a35b72c74d21c48ab43677e8e2e10818"
-    },
-    {
       "bytes": 7335,
       "path": "dynamic/恋爱/2026-10-04 19-36-31 换窗日记2026年10月3日-4日_112ca8003448.md",
       "sha256": "fb50db9f55c511a20bc9af6a40ac4d126febc5a72d30a3a32a882fe192693c9d"
@@ -453,11 +453,11 @@
       "sha256": "f11f78cc0e6b84619e12e7446285f2ecff1c47b307785ca2dd3f8984992f97a2"
     }
   ],
-  "generated_at": "2026-12-13T14:06:22+00:00",
+  "generated_at": "2026-12-14T14:06:30+00:00",
   "path_prefix": "ombre",
   "repo": "4ever-dotcom/ob-memory-Doux_Kylie",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 319290
+  "total_bytes": 319291
 }
